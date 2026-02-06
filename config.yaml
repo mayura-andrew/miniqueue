@@ -1,0 +1,22 @@
+redis:
+  host: localhost
+  port: 6379
+  db: 0
+  pool_size: 10
+
+workers:
+  count: 3
+  timeout_seconds: 5
+  retry_attempts: 3
+
+queue:
+  name: task_queue
+  max_size: 10000
+
+logging:
+  level: info
+  format: text  # or json
+
+monitoring:
+  enabled: true
+  refresh_interval_seconds: 5
